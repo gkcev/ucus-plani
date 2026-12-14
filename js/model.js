@@ -21,6 +21,7 @@ export const CODE_INFO = {
   CFR: { label: 'CFR', long: 'Call for Roster: görev çıkabilir', kind: 'standby' },
   GG: { label: 'Görev', long: 'Önceki aydan devam eden görev', kind: 'prev' },
   IBE: { label: 'Boş gün', long: 'Boş gün', kind: 'off' },
+  IBY: { label: 'Boş gün', long: 'Boş gün', kind: 'off' },
   III: { label: 'Boş gün', long: 'Boş gün', kind: 'off' },
   MUA: { label: 'Muayene', long: 'Sağlık muayenesi', kind: 'standby', ground: true },
 };
